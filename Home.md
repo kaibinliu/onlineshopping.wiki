@@ -65,3 +65,5 @@
 6. 卖家查看历史商品功能。
 7. 卖家修改商品状态功能（冻结中、销售中、已售出）
 
+## 项目下载路径：
+[项目下载路径](https://github.com/kaibinliu/onlineshopping.git)
